@@ -1,0 +1,7 @@
+uuid7-standard
+loguru
+quart
+uvicorn
+python-dotenv
+requests
+pydantic
